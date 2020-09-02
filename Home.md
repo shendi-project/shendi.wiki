@@ -14,6 +14,9 @@ Once in, the tab Build lets you select every feat of every level (limited by it'
 Auca is currently working on the UI, setting buttons, fields and tags.
 
 Things people can work independently
+
 -Some thing to import data from a .csv in python
+
 -and then make feats and items from it.
+
 -some console-driving method, that lets you select ancestry and background, and gives you boons, banes or proficiency in certain skills/lore.
